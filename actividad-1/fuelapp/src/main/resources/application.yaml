@@ -1,0 +1,16 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/fueldb
+    username: fueluser
+    password: fuelpassword
+    driver-class-name: org.postgresql.Driver
+  sql:
+    init:
+      # Siempre ejecuta el schema.sql al arrancar el contenedor
+      mode: always
+
+app:
+  ingestion:
+    # Rutas dentro de la carpeta resources
+    terrestrial-file: "data/preciosEESS_es.xls"
+    maritime-file: "data/embarcacionesPrecios_es.xls"
